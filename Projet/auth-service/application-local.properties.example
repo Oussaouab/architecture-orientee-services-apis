@@ -1,0 +1,13 @@
+# Exemple de configuration locale pour auth-service (ne jamais commiter de secrets)
+# Copier ce fichier vers application-local.properties pour personnaliser les identifiants de démonstration.
+
+app.security.users.admin.username=admin
+app.security.users.admin.password=CHANGEME_ADMIN_PASSWORD
+app.security.users.user.username=user
+app.security.users.user.password=CHANGEME_USER_PASSWORD
+
+app.jwt.issuer=http://localhost:9001
+app.jwt.audience=faculte-api
+app.jwt.key-id=faculte-key-1
+app.jwt.keys.private-path=keys/private.pem
+app.jwt.keys.public-path=keys/public.pem

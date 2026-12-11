@@ -1,0 +1,4 @@
+# Copier ce fichier en "application-local.properties" (ignoré par Git) dans TP1/Exercice-3/etudiant-service/
+# ou définir les variables d'environnement DB_ETUDIANTS_USER et DB_ETUDIANTS_PASSWORD.
+spring.datasource.username=etudiant_app
+spring.datasource.password=CHANGE_ME_STRONG_PASSWORD

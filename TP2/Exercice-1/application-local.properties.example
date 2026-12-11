@@ -1,0 +1,6 @@
+# Copier ce fichier en "application-local.properties" (ignoré par Git) dans TP2/Exercice-1/
+# pour personnaliser les comptes de démonstration sans exposer de secrets dans Git.
+app.security.users.admin.username=admin
+app.security.users.admin.password=CHANGE_ME_ADMIN_DEMO_PASSWORD
+app.security.users.user.username=user
+app.security.users.user.password=CHANGE_ME_USER_DEMO_PASSWORD

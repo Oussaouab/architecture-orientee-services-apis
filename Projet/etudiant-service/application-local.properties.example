@@ -1,0 +1,6 @@
+# Exemple de configuration locale pour etudiant-service (ne jamais commiter de secrets)
+# Copier vers application-local.properties et renseigner le mot de passe applicatif local.
+
+spring.datasource.url=jdbc:mysql://localhost:3306/etudiant_db?createDatabaseIfNotExist=false&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+spring.datasource.username=projet_etudiant_app
+spring.datasource.password=CHANGEME_ETUDIANT_DB_PASSWORD

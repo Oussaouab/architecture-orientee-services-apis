@@ -1,0 +1,5 @@
+# Copier ce fichier en "application-local.properties" (ignoré par Git) dans TP2/Exercice-2/
+# pour surcharger le chemin de la clé publique RSA ou les paramètres JWT.
+rsa.public-key-path=../Exercice-1/keys/publicKey.pem
+jwt.issuer=http://localhost:9001
+jwt.audience=tp2-banque-api
